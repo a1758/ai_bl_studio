@@ -1,45 +1,48 @@
 # ai_bl_studio
-AI 驱动的男同（BL/耽美）小说与漫画生成器，根据文字描述一键生成高品质男男爱情故事和对应漫画
-# AI 男同小说 & 漫画生成器
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-BL-blueviolet?style=flat-square)
+AI 驱动的男同（BL/耽美）小说与漫画创作平台。
 
-**一句话介绍：**  
-专注于男同（BL / 耽美 / Yaoi）题材的 AI 创作工具，用户输入文字描述即可自动生成**完整男男小说**和**高质量对应漫画/插图**。
+## 产品愿景
 
----
+专注于 BL 题材的 AI 创作工具：根据文字描述生成完整男男小说、漫画与插图，支持多种题材与风格。完整产品体验见线上 Web：[ai-bl-studio.vercel.app](https://ai-bl-studio.vercel.app)。
 
-## ✨ 核心功能
+## 仓库实际内容
 
-- **男同小说生成**：支持各种 BL 经典题材（校园、职场、玄幻、 ABO、古代、现代、强取豪夺、甜宠、虐恋等）
-- **漫画/插图生成**：根据小说情节自动生成多格漫画、封面、角色立绘
-- **角色与关系控制**：支持攻受设定、身高差、性格标签、感情线深度控制
-- **风格自定义**：日系耽美风、美式、韩漫风、写实、赛博等
-- **长篇连载支持**：保持角色记忆、剧情连贯性，可持续续写
-- **NSFW 支持**：可生成成人向情节与画面（根据后端模型能力）
+本仓库**仅维护移动端安装包工程**，不包含 Web 前端或 AI 后端源码：
 
----
+| 在本仓库 | 不在本仓库 |
+|----------|------------|
+| Expo + React Native WebView 壳 | Web UI 与业务逻辑 |
+| Android / iOS 打包与原生能力 | Python / LangChain 后端 |
+| 加载远程 Web 的 URL 配置 | 图像生成模型部署 |
 
-## 使用示例
+壳应用通过 WebView 打开 [ai-bl-studio.vercel.app](https://ai-bl-studio.vercel.app)，所有创作功能在 Vercel 部署的 Web 端运行。
 
-**输入提示词：**
-> 冷酷霸道总裁攻 × 表面温柔实则腹黑的年轻秘书受，在一次醉酒后发生关系，从此纠缠不休的故事
+## 仓库结构
 
-**输出：**
-- 多章完整小说（可指定字数、甜度、肉度）
-- 对应多格漫画 / 精美插图
-- 角色立绘 + 关键场景画面
+```
+ai_bl_studio/
+├── README.md                 # 本文件
+├── setup-mobile.sh           # 一键初始化移动端项目
+└── ai-bl-studio-mobile/      # ★ 实际开发与构建目录
+    ├── App.js                # WebView 壳
+    ├── app.json              # Expo 配置
+    ├── eas.json              # EAS 构建 profile
+    └── ...
+```
 
----
+## 快速开始
 
-## 技术栈（示例，可自行修改）
-- 后端：Python + LangChain / LlamaIndex
-- 大模型：本地部署或调用 API
-- 图像生成：Stable Diffusion / Flux / SDXL 等
-- 前端：Gradio / Streamlit / Web UI
+```bash
+cd ai-bl-studio-mobile
+pnpm install
+pnpm start
+```
 
----
+也可在仓库根目录执行 `pnpm mobile`。
+
+安装、开发、EAS 构建详见 [`ai-bl-studio-mobile/README.md`](ai-bl-studio-mobile/README.md)。
 
 ## 免责声明
+
 本项目仅供技术学习与个人创作使用，请遵守相关法律法规与平台内容规范。

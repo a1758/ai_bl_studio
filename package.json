@@ -1,0 +1,9 @@
+{
+  "name": "ai-bl-studio",
+  "private": true,
+  "scripts": {
+    "mobile": "cd ai-bl-studio-mobile && pnpm start",
+    "mobile:android": "cd ai-bl-studio-mobile && pnpm android",
+    "mobile:install": "cd ai-bl-studio-mobile && pnpm install"
+  }
+}

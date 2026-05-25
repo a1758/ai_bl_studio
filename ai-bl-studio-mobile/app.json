@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "AI BL Studio",
+    "slug": "ai-bl-studio-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#060308",
+    "primaryColor": "#060308",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aiblstudio.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#060308"
+      },
+      "package": "com.aiblstudio.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#060308"
+        }
+      ]
+    ],
+    "extra": {
+      "webUrl": "https://ai-bl-studio.vercel.app",
+      "eas": {
+        "projectId": "3afef7e0-d35a-491b-9c4d-e4e73b431d65"
+      }
+    },
+    "owner": "a1758"
+  }
+}
